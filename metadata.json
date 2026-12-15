@@ -1,0 +1,8 @@
+{
+  "name": "AndroForge Studio",
+  "description": "Entorno visual sin código para crear aplicaciones Android con vista previa en vivo, SDK y NDK completos, generador multilenguaje (Kotlin, C++, C#, Dart), base de datos visual y módulo TikLive para directos y juegos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
